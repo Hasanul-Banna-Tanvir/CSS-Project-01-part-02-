@@ -1,0 +1,125 @@
+@media ( max-width: 720px) {
+    nav{
+        padding: 20px 15px;
+    }
+    nav .login{
+        display: none;
+    }
+.container{
+    width: 100%;
+}
+ nav .menu{
+    display: none;
+ } 
+ nav .mobile-menu{
+    display: block;
+}
+/* banner */
+#banner .contains{
+   width: 100%; 
+}
+ #banner .row{
+    display: block;
+    padding: 50px 25px; 
+}
+#banner .row h2{
+    font-size: 50px;
+}
+#banner .row .img_parent{ 
+    text-align: center;
+    margin-top: 15px;
+}
+#banner .row img{
+    width: 80%;
+ }
+ /* client */
+#client  .image{
+    padding: 30px;
+}
+#client .img_parent{
+    flex-basis: 30%;
+    text-align: center;
+}
+/* community */
+#community .heading h3{
+    font-size: 24px;
+}
+#community .parent{
+    width: 100%;
+}
+/* service */
+#service .row .content{
+    width: 100%;
+    
+}
+#service .row .image{
+    width: 100%;
+    
+}
+/* help */
+#help .heading , #help .contains{
+    width: 100%;
+    padding: 0 20px;
+}
+#help .heading{
+    margin-bottom: 30px;
+    text-align: center;
+}
+#help .contains .row:first-child .row{
+    width: 100%;
+    justify-content: center;
+}
+/* design */
+#design .row .image{
+    width: 100%;
+}
+#design .row .main_contains{
+    width: 100%;
+    margin-top: 20px;
+    
+}
+/* customer */
+#customer .row .image{
+    width: 100%;
+}
+#customer .row .main{
+    width: 100%;
+    margin-top: 20px;
+}
+
+#customer .users{
+    padding: 0px;
+}
+/* marketing */
+#marketing .parent {
+    width: 100%;
+}
+#marketing .content{
+    bottom: 23%;
+    padding: 32px 16px;
+}
+#marketing .heading{
+    padding: 0 20px;
+}
+/* footer */
+
+#footer .info .row .icon{
+    width: 100%;
+}
+#footer .info .row .contact .about{
+    width: 100%;
+}
+
+#footer .info .row .contact .support{
+     width: 100%;
+}
+#footer .form{
+    width: 100%;
+    padding: 20px 50px;
+}
+#footer .form form{
+justify-items: center;
+margin-top: 10px;
+}
+
+}
